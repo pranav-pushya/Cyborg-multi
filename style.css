@@ -1,0 +1,172 @@
+body {
+    margin: 0;
+    background: #000;
+    overflow: hidden;
+    font-family: 'Consolas', monospace;
+}
+
+#hud {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(0, 0, 0, 0.8);
+    border: 1px solid #00ffcc;
+    padding: 15px;
+    color: #00ffcc;
+    z-index: 100;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.row {
+    margin-bottom: 5px;
+}
+
+.red {
+    color: #f00;
+    font-weight: bold;
+}
+
+.green {
+    color: #0f0;
+    font-weight: bold;
+}
+
+.white {
+    color: #fff;
+    font-weight: bold;
+}
+
+.bar-container {
+    width: 100%;
+    height: 5px;
+    background: #333;
+    margin-top: 5px;
+}
+
+#charge-bar {
+    width: 0%;
+    height: 100%;
+    background: #ff0;
+    transition: width 0.1s;
+}
+
+#overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    cursor: pointer;
+}
+
+#btn {
+    border: 2px solid #0f0;
+    padding: 20px 40px;
+    font-size: 20px;
+    background: #002200;
+    color: #0f0;
+    text-transform: uppercase;
+}
+
+#flash {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: white;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 900;
+    transition: opacity 0.1s;
+}
+
+#c {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+#cam-preview {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 240px;
+    height: 180px;
+    border: 2px solid #333;
+    z-index: 10;
+    background: #111;
+    transform: scaleX(-1);
+}
+
+#spellbook {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0, 10, 20, 0.85);
+    border: 1px solid #00ffaa;
+    border-radius: 8px;
+    padding: 15px;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    z-index: 100;
+    box-shadow: 0 0 15px rgba(0, 255, 170, 0.2);
+    pointer-events: auto;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+#spellbook .title {
+    color: #00ffaa;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+    text-align: center;
+    border-bottom: 1px solid #00ffaa;
+    padding-bottom: 5px;
+}
+
+#spellbook .spell {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+    min-width: 280px;
+    gap: 15px;
+}
+
+#spellbook .spell span:first-child {
+    color: #aaa;
+}
+
+#spellbook .spell span:last-child {
+    color: #fff;
+    font-weight: bold;
+    text-align: right;
+}
+
+#watermark {
+    position: fixed;
+    bottom: 20px;
+    right: 280px; /* Left of the camera preview */
+    color: rgba(0, 255, 170, 0.4);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    pointer-events: none;
+    z-index: 1000;
+    text-shadow: 0 0 5px rgba(0, 255, 170, 0.2);
+    user-select: none;
+}
