@@ -27,7 +27,6 @@ The core gameplay loop is driven by a custom state machine that interprets finge
 | **🖐️ Open Palm** | **Magic Sigil** | Summons a rotating, Doctor Strange-inspired magical rune/shield in front of your hand. |
 | **🤘 Rock On** | **Time Reversal** | Triggers the *Eye of Agamotto* effect. Accesses the physics history buffer to literally rewind the trajectory of all particles and drones. |
 | **🤏 Dual Pinch** | **Portal Tear** | (Requires two hands). Pulling your pinched hands apart tears open a fiery orange interdimensional portal in 3D space. |
-| **👍 Thumbs Up** | **God Mode (Easter Egg)** | Immediately halts normal physics and commands all 3,000 particles to rapidly swarm and spell out **PRANAV** in 3D space. |
 
 ---
 
